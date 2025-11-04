@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>John Parker Tillman</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <script src="http://code.jquery.com/jquery.com/jquery-latest.min.js"></script>
+    <script>
+      function displayText() {
+        var text= document.getElementById("textField");
+        text.style.display= "block"
+      }
+    </script>
+        <script>
+          function newText() {
+            var text= document.getElementById("forgetText");
+            text.style.display= "block"
+          }
+        </script>
+ 
+  </head>
+  <body>
+
+    <h1 id="profile-header">Profile Page</h1>
+    
+
+    
+      <a id="home-link" href="index.html">Home Page</a>
+
+    </div>
+    <style>
+      body {
+        background: lightgray;
+        color: black;
+      }
+    </style>
+
+    <div class="pictures">
+      <img src="images/Subject.png" alt="Dogs" id="dog-pic"/>
+      <img src="images/CS 1301 Lab01 Tiger Woods.jpeg" alt="Golf" id="tiger-woods">
+      <img src="images/newSki.jpeg" alt="Ski" id="ski-pic">
+      <img src="images/IMG_0869.JPG" alt="Friends" id="high-school">
+      <img src="images/profilePic.jpg" alt="Me" class="head-shot">
+
+    </div>
+    
+    <div class= "clicker-buttons">
+      <button onclick="displayText()" id="visible">Learn About Me</button>
+      <div id="textField" style="display: none;">
+        About me: I'm John Parker Tillman a second year industrial engineering major. Originally from a small town in southeast Georgia with a small population of around 5,000, Atlanta has been quite the adjustment for me. I come from a family of five, including my two sisters who are proud Georgia Southern graduates. At home, we have two dogs, Charlie and Si, both of which are strays we found when they were puppies and took in to raise. In my downtime, you'll often find me staying active through workouts, hitting the golf course, or hanging out with friends. Every once and a while I get a chance to snow ski, which is always a good time, even though I spend more time on the ground than on my feet.
+      </div>
+      <button onclick="newText()" id="forget-about">Forget About Me</button>
+      <div id="forgetText" style="display: none;">
+        You thought!
+
+        
+    </div>
+  
+    
+  </body>
+</html>
